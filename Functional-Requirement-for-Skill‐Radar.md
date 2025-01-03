@@ -4,6 +4,9 @@ This tool is meant to provide a very accurate and clear Answer to "WHO AM I ?" i
 
 **This tool is also designed to Identify Gaps in Knowledge** 
 
+**This tool is also intended to re-map the Technical Knowledge as Headlines and Titles at a Specific Heirarical way**
+
+
 # Scope
 this database will Include all Entities Under **TOOL WORLD** and **CONCEPT WORLD**
 
@@ -53,3 +56,20 @@ Fields, of Course, Have Many Branches under them,
 - Every Sub Tool MAY have Sub tool Detail
 
 
+***
+
+
+## the Concept World
+
+the Concept World is Meant to EXTRACT and IDENTIFY and Similar Concepts from Multiple Containers
+
+### Concept
+- the most of tools are the applications of a Concept
+- the tool applies one Concept, BUT Concepts apply at Different tools (as usual at Different Containers)
+- Every Concept has a Concept name
+- Some concepts have Relations to Each Other that represent the inner connections to each other
+
+### sub Concept 
+- some concepts Have some Sub concepts
+- every sub concept has a name
+- Every Sub concept MAY have a sub tool Detail
